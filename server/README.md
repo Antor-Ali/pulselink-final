@@ -2,10 +2,12 @@
 
 Modular **Express 5 + MongoDB + TypeScript** API for PulseLink, a community blood donation network built for Bangladesh.
 
-## Live API
+## Live API & links
 
-> Add the deployed API base URL here before submitting (for example `https://pulselink-api.vercel.app`).
-> Local base URL: `http://localhost:5000`
+- **Live API base URL:** `https://pulselink-final.onrender.com/api` (health check: `https://pulselink-final.onrender.com/api/health`)
+- **Live frontend:** `https://pulselink-final.vercel.app`
+- **Source repository:** `https://github.com/Antor-Ali/pulselink-final` (this server lives in the `server/` folder; the Next.js client lives in `client/`)
+- Local base URL: `http://localhost:5000`
 
 ## What this service does
 
@@ -183,9 +185,10 @@ With `PAYMENT_MODE=demo`, contributions are recorded immediately as paid demo en
 
 ## Deployment notes
 
+- **Current deployment:** Render Web Service with MongoDB Atlas; the public URL is `https://pulselink-final.onrender.com`.
 - Deploy to Render / Railway / Fly.io or a VPS with Node 20+ and set all environment variables in the host dashboard.
 - Use MongoDB Atlas and whitelist the server's IP (or `0.0.0.0/0` for dynamic hosts).
-- Set `CLIENT_URL` to the exact deployed frontend origin (no trailing slash) and `SERVER_URL` to the public HTTPS API URL.
+- Set `CLIENT_URL` to the exact deployed frontend origin (no trailing slash) and `SERVER_URL` to the public HTTPS API URL. The current deployment allows `https://pulselink-final.vercel.app` (add extra origins such as preview URLs via `CORS_ORIGINS`).
 - Behind a proxy, `trust proxy` is already enabled so rate limiting sees real client IPs.
 - Build command: `npm run build`; start command: `npm start`.
 

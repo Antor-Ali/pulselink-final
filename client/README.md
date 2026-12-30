@@ -2,9 +2,11 @@
 
 **PulseLink** is a community blood donation network for Bangladesh. This repository is the **Next.js App Router + TypeScript** frontend: an editorial, responsive experience where donors post and manage requests, patients find compatible donors, and admins keep the network trustworthy.
 
-> **Live site:** add the deployed URL here before submitting (for example `https://pulselink.vercel.app`).
+> **Live site:** <https://pulselink-final.vercel.app>
 >
-> **API repository:** add the deployed API repository link here (the Express + MongoDB server lives in the sibling `server/` project).
+> **Live API:** <https://pulselink-final.onrender.com/api>
+>
+> **Source repository:** <https://github.com/Antor-Ali/pulselink-final> — the Next.js client lives in `client/` and the Express + MongoDB API lives in `server/`.
 >
 > Local frontend: `http://localhost:3000` · Local API: `http://localhost:5000/api`
 
@@ -194,15 +196,17 @@ src/
 
 ## Deployment
 
-### Vercel (recommended for Next.js)
+### Vercel (current deployment)
 
-1. Push this `client` repository to GitHub.
-2. Import it in Vercel with **Root Directory** set to the repository root (this folder).
+The live frontend is deployed on Vercel at `https://pulselink-final.vercel.app`, connected to the GitHub repository with **Root Directory** set to `client`.
+
+1. Push this repository to GitHub.
+2. Import it in Vercel (or run `vercel --prod` from `client/`) with **Root Directory** set to `client` (for a standalone copy of this folder, use the repository root).
 3. Framework preset: **Next.js**; build command `npm run build`; install command `npm install`.
 4. Add environment variables in Vercel → Settings → Environment Variables:
-   - `NEXT_PUBLIC_API_URL` = `https://<your-api-host>/api`
+   - `NEXT_PUBLIC_API_URL` = `https://pulselink-final.onrender.com/api`
    - `IMGBB_API_KEY` = your ImageBB key (optional but needed for photo uploads)
-5. Deploy. Then update the API server's `CLIENT_URL` (and `CORS_ORIGINS` if using preview URLs) to this Vercel domain and redeploy the API.
+5. Deploy. Then make sure the API server's `CLIENT_URL` (and `CORS_ORIGINS` if using preview URLs) includes this domain and redeploy the API.
 6. If using live SSLCommerz, confirm the API's `SERVER_URL`, `CLIENT_URL`, store credentials and `PAYMENT_MODE=sslcommerz` match the deployed URLs so payment redirects return to `/dashboard/funding?payment=…`.
 
 ### Other hosts
