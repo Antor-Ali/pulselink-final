@@ -216,7 +216,7 @@ export default function ProfilePage() {
         }
       />
 
-      <div className="mt-7 grid gap-6 xl:grid-cols-[0.88fr_1.12fr] xl:items-start">
+      <div className="mt-7 grid grid-cols-1 gap-6 xl:grid-cols-[0.88fr_1.12fr] xl:items-start">
         <aside className="space-y-5">
           <article className="relative overflow-hidden rounded-[2rem] bg-[radial-gradient(circle_at_15%_10%,#701b29_0%,#3d1018_48%,#27090e_100%)] p-6 text-cream shadow-lift sm:p-7">
             <div className="surface-dots pointer-events-none absolute inset-0 opacity-50" aria-hidden />
@@ -459,7 +459,7 @@ export default function ProfilePage() {
                   <p className="field-hint">Update this if you were matched with a different group later.</p>
                 </div>
 
-                <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label htmlFor="profile-district" className="field-label">
                       District

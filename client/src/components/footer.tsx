@@ -52,7 +52,7 @@ export function Footer() {
         aria-hidden
       />
       <div className="container-page relative py-16 lg:py-20">
-        <div className="grid gap-12 lg:grid-cols-[1.25fr_0.75fr_0.8fr_1fr]">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1.25fr_0.75fr_0.8fr_1fr]">
           <div>
             <Brand tone="cream" />
             <p className="mt-5 max-w-xs text-sm leading-7 text-rose/70">

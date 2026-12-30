@@ -100,7 +100,7 @@ export default function PublicDonationRequestsPage() {
       <section className="py-12 sm:py-16">
         <div className="container-page">
           {loading ? (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {Array.from({ length: 6 }).map((_, index) => (
                 <div key={index} className="rounded-[1.75rem] border border-line/80 bg-cream p-6 shadow-card">
                   <div className="flex gap-3.5">
@@ -145,7 +145,7 @@ export default function PublicDonationRequestsPage() {
             />
           ) : (
             <>
-              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {requests.map((request, index) => (
                   <div key={request._id} className="animate-fade-up">
                     <PublicRequestCard request={request} index={index} />

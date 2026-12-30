@@ -195,7 +195,7 @@ function StaffOverview() {
         <RequestCharts charts={stats.charts} />
       </section>
 
-      <div className="mt-8 grid gap-5 lg:grid-cols-[0.78fr_1.22fr]">
+      <div className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-[0.78fr_1.22fr]">
         <StatusBreakdownCard breakdown={stats.statusBreakdown} />
 
         <article className="card-surface flex h-full flex-col p-5 sm:p-6">
@@ -280,12 +280,12 @@ function StaffOverviewSkeleton({ greeting }: { greeting: string }) {
           </div>
         ))}
       </div>
-      <div className="mt-10 grid gap-5 lg:grid-cols-3">
+      <div className="mt-10 grid grid-cols-1 gap-5 lg:grid-cols-3">
         {Array.from({ length: 3 }).map((_, index) => (
           <Skeleton key={index} className="h-[340px] rounded-[1.75rem]" />
         ))}
       </div>
-      <div className="mt-8 grid gap-5 lg:grid-cols-[0.78fr_1.22fr]">
+      <div className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-[0.78fr_1.22fr]">
         <Skeleton className="h-80 rounded-[1.75rem]" />
         <Skeleton className="h-80 rounded-[1.75rem]" />
       </div>
@@ -358,7 +358,7 @@ function DonorOverview() {
         }
       />
 
-      <div className="mt-7 grid gap-5 xl:grid-cols-[1.02fr_0.98fr]">
+      <div className="mt-7 grid grid-cols-1 gap-5 xl:grid-cols-[1.02fr_0.98fr]">
         <article className="relative overflow-hidden rounded-[2rem] bg-[radial-gradient(circle_at_12%_10%,#701b29_0%,#3d1018_46%,#27090e_100%)] p-6 text-cream shadow-lift sm:p-7">
           <div className="surface-dots pointer-events-none absolute inset-0 opacity-50" aria-hidden />
           <div className="pointer-events-none absolute -right-16 -top-20 size-56 rounded-full bg-crimson/35 blur-3xl" aria-hidden />
@@ -466,7 +466,7 @@ function DonorOverview() {
         </div>
 
         {loading ? (
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
             {Array.from({ length: 3 }).map((_, index) => (
               <div key={index} className="card-surface p-6">
                 <div className="flex items-center justify-between">
@@ -510,7 +510,7 @@ function DonorOverview() {
             }
           />
         ) : (
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
             {requests.map((request) => (
               <article
                 key={request._id}

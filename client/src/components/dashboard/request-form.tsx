@@ -158,7 +158,7 @@ export function RequestForm({ mode, initialValues, onSubmit, cancelHref }: Reque
         </div>
 
         <div className="space-y-5">
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="request-recipient" className="field-label">
                 Patient / recipient name
@@ -209,7 +209,7 @@ export function RequestForm({ mode, initialValues, onSubmit, cancelHref }: Reque
             </div>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="request-date" className="field-label">
                 Date blood is needed
@@ -271,7 +271,7 @@ export function RequestForm({ mode, initialValues, onSubmit, cancelHref }: Reque
           </div>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           <div>
             <label htmlFor="request-district" className="field-label">
               District

@@ -94,7 +94,7 @@ export default function CreateDonationRequestPage() {
         description="Give donors clear, accurate details: who needs blood, which group, where to go and when. A complete request gets a confident yes much faster."
       />
 
-      <div className="mt-8 grid gap-6 xl:grid-cols-[minmax(0,1fr)_330px] xl:items-start">
+      <div className="mt-8 grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_330px] xl:items-start">
         <div className="min-w-0">
           <RequestForm mode="create" onSubmit={handleSubmit} cancelHref="/dashboard/my-donation-requests" />
         </div>

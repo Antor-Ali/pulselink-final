@@ -248,7 +248,7 @@ export default function AllUsersPage() {
         className="mt-6 rounded-[1.75rem] border border-line/80 bg-cream p-4 shadow-card sm:p-5"
         aria-label="Filter users"
       >
-        <div className="grid gap-3 md:grid-cols-[1fr_170px_170px_auto] md:items-end">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-[1fr_170px_170px_auto] md:items-end">
           <div>
             <label htmlFor="user-search" className="field-label">
               Search by name or email
@@ -362,7 +362,7 @@ export default function AllUsersPage() {
                 </div>
               ))}
             </div>
-            <div className="grid gap-4 p-4 sm:grid-cols-2 xl:hidden">
+            <div className="grid grid-cols-1 gap-4 p-4 sm:grid-cols-2 xl:hidden">
               {Array.from({ length: 4 }).map((_, index) => (
                 <div key={index} className="rounded-2xl border border-line/70 p-4">
                   <div className="flex items-center gap-3">
@@ -470,7 +470,7 @@ export default function AllUsersPage() {
               </table>
             </div>
 
-            <div className="grid gap-4 p-4 lg:grid-cols-2 xl:hidden">
+            <div className="grid grid-cols-1 gap-4 p-4 lg:grid-cols-2 xl:hidden">
               {users.map((member) => {
                 const isSelf = member._id === currentUser._id;
                 return (

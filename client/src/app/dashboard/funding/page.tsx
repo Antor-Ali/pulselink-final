@@ -250,7 +250,7 @@ export default function FundingPage() {
         </div>
       ) : null}
 
-      <div className="mt-7 grid gap-5 xl:grid-cols-[1.08fr_0.92fr]">
+      <div className="mt-7 grid grid-cols-1 gap-5 xl:grid-cols-[1.08fr_0.92fr]">
         <article className="relative flex flex-col overflow-hidden rounded-[2rem] bg-[radial-gradient(circle_at_10%_10%,#701b29_0%,#3d1018_48%,#27090e_100%)] p-6 text-cream shadow-lift sm:p-8">
           <div className="surface-dots pointer-events-none absolute inset-0 opacity-50" aria-hidden />
           <div className="pointer-events-none absolute -right-20 -top-24 size-64 rounded-full bg-crimson/35 blur-3xl" aria-hidden />
@@ -296,8 +296,8 @@ export default function FundingPage() {
           </div>
         </article>
 
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-1 xl:content-between">
-          <div className="grid gap-4 sm:col-span-2 sm:grid-cols-2 xl:col-span-1">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-1 xl:content-between">
+          <div className="grid grid-cols-1 gap-4 sm:col-span-2 sm:grid-cols-2 xl:col-span-1">
             <div className="card-surface p-5">
               <div className="flex items-center gap-2.5">
                 <span className="flex size-9 items-center justify-center rounded-xl bg-amber-50 text-amber-700">
@@ -335,7 +335,7 @@ export default function FundingPage() {
 
           <div className="card-surface p-5 sm:col-span-2 xl:col-span-1">
             <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-crimson">Where your fund goes</p>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-3 xl:grid-cols-1">
+            <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3 xl:grid-cols-1">
               {[
                 { icon: Stethoscope, title: "Screening drives", body: "Group checks and camp screening supplies for first-time donors." },
                 { icon: MapPin, title: "Donor transport", body: "Helping willing donors reach hospitals and camps on time." },

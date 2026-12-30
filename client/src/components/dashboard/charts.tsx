@@ -161,7 +161,7 @@ export function RequestCharts({
   charts: { daily: ChartPoint[]; weekly: ChartPoint[]; monthly: ChartPoint[] };
 }) {
   return (
-    <div className="grid gap-5 lg:grid-cols-3">
+    <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
       <ChartCard
         title="Daily requests"
         caption="Last 7 days"

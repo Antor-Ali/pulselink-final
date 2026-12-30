@@ -93,7 +93,7 @@ export function LandingHero() {
           </div>
         ) : null}
 
-        <div className="grid items-center gap-12 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 xl:gap-16">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 xl:gap-16">
           <div>
             <motion.div {...fadeUp(0)} className="eyebrow">
               <span className="relative flex size-2">

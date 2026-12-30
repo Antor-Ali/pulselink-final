@@ -225,11 +225,11 @@ export default function DonationRequestDetailPage() {
       </section>
 
       <section className="py-10 sm:py-14">
-        <div className="container-page grid gap-6 lg:grid-cols-[1.35fr_0.85fr] lg:items-start">
+        <div className="container-page grid grid-cols-1 gap-6 lg:grid-cols-[1.35fr_0.85fr] lg:items-start">
           <div className="space-y-5">
             <article className="card-surface p-6 sm:p-7">
               <h2 className="font-display text-[1.7rem] leading-tight text-oxblood">Where and when to give</h2>
-              <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div className="rounded-2xl border border-line/80 bg-paper/70 p-4">
                   <div className="flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.16em] text-muted">
                     <Hospital className="size-4 text-crimson" aria-hidden />
@@ -550,11 +550,11 @@ export default function DonationRequestDetailPage() {
 
 function DetailSkeleton() {
   return (
-    <div className="grid gap-6 lg:grid-cols-[1.35fr_0.85fr]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.35fr_0.85fr]">
       <div className="space-y-5">
         <div className="card-surface p-7">
           <Skeleton className="h-7 w-2/5" />
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+          <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
             <Skeleton className="h-36 rounded-2xl" />
             <Skeleton className="h-36 rounded-2xl" />
           </div>

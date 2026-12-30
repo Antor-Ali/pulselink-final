@@ -229,7 +229,7 @@ export default function HomepageContentPage() {
         }
       />
 
-      <div className="mt-7 grid gap-4 sm:grid-cols-3">
+      <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-3">
         <div className="card-surface flex items-center gap-4 p-5">
           <span className="icon-tile bg-rose text-crimson">
             <Megaphone className="size-5" aria-hidden />
@@ -263,7 +263,7 @@ export default function HomepageContentPage() {
 
       <div className="mt-8">
         {loading ? (
-          <div className="grid gap-5 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
             {Array.from({ length: 4 }).map((_, index) => (
               <div key={index} className="card-surface p-6">
                 <div className="flex items-center justify-between">
@@ -306,7 +306,7 @@ export default function HomepageContentPage() {
             }
           />
         ) : (
-          <div className="grid gap-5 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
             {announcements.map((announcement) => {
               const busy = busyId === announcement._id;
               return (

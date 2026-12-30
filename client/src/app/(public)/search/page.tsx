@@ -251,7 +251,7 @@ export default function SearchDonorsPage() {
               ) : null}
             </div>
 
-            <div className="grid gap-4 lg:grid-cols-[1fr_1fr_1fr_auto] lg:items-end">
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_1fr_1fr_auto] lg:items-end">
               <div>
                 <label htmlFor="search-blood" className="field-label">
                   Blood group
@@ -341,7 +341,7 @@ export default function SearchDonorsPage() {
           </div>
 
           {loading ? (
-            <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {Array.from({ length: 6 }).map((_, index) => (
                 <div key={index} className="rounded-[1.75rem] border border-line/80 bg-cream p-5 shadow-card">
                   <div className="flex items-center gap-3.5">
@@ -394,7 +394,7 @@ export default function SearchDonorsPage() {
               <motion.div
                 initial={reduceMotion ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
-                className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
               >
                 {visibleDonors.map((donor, index) => (
                   <motion.article

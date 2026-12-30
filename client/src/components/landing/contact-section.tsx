@@ -91,7 +91,7 @@ export function ContactSection() {
         </div>
 
         <div className="mt-11 overflow-hidden rounded-[2.25rem] border border-line/80 bg-cream shadow-soft sm:rounded-[2.75rem]">
-          <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
+          <div className="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr]">
             <div className="relative overflow-hidden bg-oxblood p-7 text-cream sm:p-9 lg:p-10">
               <div className="surface-dots pointer-events-none absolute inset-0 opacity-50" aria-hidden />
               <div className="pointer-events-none absolute -right-16 bottom-0 size-56 rounded-full bg-crimson/35 blur-3xl" aria-hidden />
@@ -170,7 +170,7 @@ export function ContactSection() {
                 </div>
               ) : null}
 
-              <form onSubmit={onSubmit} noValidate className="grid gap-5 sm:grid-cols-2">
+              <form onSubmit={onSubmit} noValidate className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div>
                   <label htmlFor="contact-name" className="field-label">
                     Your name

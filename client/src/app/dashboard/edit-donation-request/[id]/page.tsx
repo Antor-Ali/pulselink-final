@@ -72,7 +72,7 @@ export default function EditDonationRequestPage() {
           <Skeleton className="h-11 w-2/3 max-w-xl" />
           <Skeleton className="h-4 w-full max-w-2xl" />
         </div>
-        <div className="mt-8 grid gap-6 xl:grid-cols-[minmax(0,1fr)_330px]">
+        <div className="mt-8 grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_330px]">
           <div className="space-y-6">
             <Skeleton className="h-72 rounded-[1.75rem]" />
             <Skeleton className="h-80 rounded-[1.75rem]" />

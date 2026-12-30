@@ -17,7 +17,7 @@ export function CompatibilitySection() {
     <section id="compatibility" className="scroll-mt-24 pb-16 sm:pb-20 lg:pb-24">
       <div className="container-page">
         <div className="relative overflow-hidden rounded-[2.25rem] border border-line/80 bg-cream shadow-soft sm:rounded-[2.75rem]">
-          <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
+          <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr]">
             <div className="relative overflow-hidden bg-oxblood p-6 text-cream sm:p-9 lg:p-11">
               <div className="surface-dots pointer-events-none absolute inset-0 opacity-50" aria-hidden />
               <div className="pointer-events-none absolute -bottom-24 -left-20 size-64 rounded-full bg-crimson/35 blur-3xl" aria-hidden />
@@ -93,7 +93,7 @@ export function CompatibilitySection() {
                   </div>
                 </div>
 
-                <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div className="rounded-[1.5rem] border border-line/80 bg-white p-5 shadow-card">
                     <div className="flex items-center gap-2.5">
                       <span className="flex size-9 items-center justify-center rounded-xl bg-rose text-crimson">

@@ -177,7 +177,7 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="grid min-h-screen lg:grid-cols-[1.06fr_0.94fr]">
+    <div className="grid grid-cols-1 min-h-screen lg:grid-cols-[1.06fr_0.94fr]">
       <div className="flex flex-col px-5 py-6 sm:px-10 lg:px-14 xl:px-20">
         <div className="flex items-center justify-between">
           <Brand />
@@ -377,7 +377,7 @@ export default function RegisterPage() {
                     )}
                   </div>
 
-                  <div className="grid gap-4 sm:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                     <div>
                       <label htmlFor="register-district" className="field-label">
                         District
@@ -449,7 +449,7 @@ export default function RegisterPage() {
                   <p className="mt-1 text-sm font-bold text-oxblood">Choose a password you don&apos;t use elsewhere</p>
                 </div>
 
-                <div className="grid gap-4 sm:grid-cols-2">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div>
                     <label htmlFor="register-password" className="field-label">
                       Password

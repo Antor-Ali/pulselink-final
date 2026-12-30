@@ -104,7 +104,7 @@ export function HowItWorksSection() {
           </Reveal>
         </div>
 
-        <div className="relative mt-12 grid gap-5 md:grid-cols-3">
+        <div className="relative mt-12 grid grid-cols-1 gap-5 md:grid-cols-3">
           <div
             className="pointer-events-none absolute left-[16%] right-[16%] top-[4.25rem] hidden h-px border-t border-dashed border-oxblood/20 md:block"
             aria-hidden
@@ -161,7 +161,7 @@ export function FeaturesSection() {
           </Reveal>
         </div>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {FEATURES.map((feature, index) => (
             <Reveal key={feature.title} delay={index * 0.08} className="h-full">
               <article className="flex h-full flex-col rounded-[1.75rem] border border-line/80 bg-cream p-6 shadow-card transition duration-300 hover:-translate-y-1.5 hover:border-crimson/20 hover:shadow-lift">
@@ -192,7 +192,7 @@ export function EligibilitySection() {
   return (
     <section id="eligibility" className="scroll-mt-24 py-16 sm:py-20 lg:py-24">
       <div className="container-page">
-        <div className="grid items-start gap-10 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
+        <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
           <div>
             <Reveal>
               <p className="eyebrow">
@@ -206,7 +206,7 @@ export function EligibilitySection() {
               </p>
             </Reveal>
 
-            <div className="mt-9 grid gap-4 sm:grid-cols-2">
+            <div className="mt-9 grid grid-cols-1 gap-4 sm:grid-cols-2">
               {ELIGIBILITY_GUIDE.map((item, index) => (
                 <Reveal key={item.title} delay={index * 0.07}>
                   <div className="flex h-full gap-3.5 rounded-2xl border border-line/80 bg-cream p-5 shadow-card">
